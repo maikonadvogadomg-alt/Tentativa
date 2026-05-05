@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "stickers",
+    "icon": "https://github.com/expo.png",
+    "platforms": ["ios"],
+    "plugins": [
+      [
+        "@config-plugins/ios-stickers",
+        {
+          "name": "Stickers",
+          "stickerBundleId": "dev.bacon.iosstickers.stickers",
+          "icon": "./assets/imessage-icon.png",
+          "columns": 4,
+          "stickers": [
+            "./assets/stickers/annoyed.png",
+            "./assets/stickers/cuddle.png",
+            "./assets/stickers/crazy.png",
+            "./assets/stickers/cant.png",
+            "./assets/stickers/donno.png",
+            "./assets/stickers/cozzy.png",
+            "./assets/stickers/dork.png",
+            "./assets/stickers/focus.png",
+            "./assets/stickers/avocool.png",
+            "./assets/stickers/coder-girl.png",
+            "./assets/stickers/teapot.png"
+          ]
+        }
+      ]
+    ]
+  }
+}

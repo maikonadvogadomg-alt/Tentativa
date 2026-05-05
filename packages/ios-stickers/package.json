@@ -1,0 +1,42 @@
+{
+  "name": "@config-plugins/ios-stickers",
+  "version": "13.0.0",
+  "description": "Config plugin to auto configure iOS iMessage stickers",
+  "main": "build/withStickerPack.js",
+  "types": "build/withStickerPack.d.ts",
+  "sideEffects": false,
+  "license": "MIT",
+  "files": [
+    "build"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/expo/config-plugins.git",
+    "directory": "packages/ios-stickers"
+  },
+  "scripts": {
+    "build": "expo-module build",
+    "clean": "expo-module clean",
+    "lint": "expo-module lint",
+    "test": "expo-module test",
+    "prepare": "expo-module prepare",
+    "expo-module": "expo-module"
+  },
+  "keywords": [
+    "react",
+    "expo"
+  ],
+  "dependencies": {
+    "@expo/image-utils": "catalog:",
+    "@expo/plist": "catalog:",
+    "schema-utils": "catalog:",
+    "xcode": "catalog:"
+  },
+  "devDependencies": {
+    "expo-module-scripts": "catalog:",
+    "jest": "catalog:"
+  },
+  "peerDependencies": {
+    "expo": "catalog:"
+  }
+}

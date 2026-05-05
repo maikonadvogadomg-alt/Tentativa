@@ -1,0 +1,35 @@
+---
+blank_issues_enabled: false
+contact_links:
+  - name: 🤔 Question about an Expo Config Plugin
+    about: >-
+      If you have a question about an Expo Config Plugin, please ask it on the
+      forums, discord, Twitter, or Stack Overflow.
+    url: https://forums.expo.io/
+  - about: Adjust React Native SDK
+    name: 📦 react-native-adjust issues
+    url: https://github.com/adjust/react_native_sdk/issues
+  - about: >-
+      A module provides upload, download, and files access API. Supports file
+      stream read/write for process large files.
+    name: 📦 react-native-blob-util issues
+    url: https://github.com/RonRadtke/react-native-blob-util/issues
+  - about: Branch Metrics React Native SDK
+    name: 📦 react-native-branch issues
+    url: >-
+      https://github.com/BranchMetrics/react-native-branch-deep-linking-attribution/issues
+  - about: iOS 10 CallKit and Android ConnectionService Framework For React Native
+    name: 📦 react-native-callkeep issues
+    url: https://github.com/react-native-webrtc/react-native-callkeep/issues
+  - about: Programmatically change the app icon in React Native.
+    name: 📦 react-native-dynamic-app-icon issues
+    url: https://github.com/idearockers/react-native-dynamic-app-icon/issues
+  - about: A react native PDF view component, support ios and android platform
+    name: 📦 react-native-pdf issues
+    url: https://github.com/wonday/react-native-pdf/issues
+  - about: A React Native library that enables you to use iOS 12+ Siri Shortcuts.
+    name: 📦 react-native-siri-shortcut issues
+    url: https://github.com/Gustash/react-native-siri-shortcut/issues
+  - about: WebRTC for React Native
+    name: 📦 react-native-webrtc issues
+    url: https://github.com/react-native-webrtc/react-native-webrtc/issues

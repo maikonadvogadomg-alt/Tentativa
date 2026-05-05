@@ -1,0 +1,44 @@
+{
+  "name": "@config-plugins/apple-settings",
+  "version": "7.0.0",
+  "description": "Config plugin to generate custom Apple settings UI",
+  "license": "MIT",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "sideEffects": false,
+  "files": [
+    "build"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/expo/config-plugins.git",
+    "directory": "packages/apple-settings"
+  },
+  "scripts": {
+    "build": "expo-module build",
+    "clean": "expo-module clean",
+    "lint": "expo-module lint",
+    "test": "expo-module test",
+    "generate-types": "json2ts -i ./src/schema/SettingsPlist.json -o ./src/schema/SettingsPlist.ts --additionalProperties=false --unknownAny=false",
+    "prepare": "expo-module prepare && pnpm generate-types",
+    "expo-module": "expo-module"
+  },
+  "keywords": [
+    "react",
+    "expo"
+  ],
+  "dependencies": {
+    "@bacons/xcode": "^1.0.0-alpha.12",
+    "@expo/plist": "catalog:",
+    "iconv-lite": "^0.6.3",
+    "schema-utils": "catalog:"
+  },
+  "devDependencies": {
+    "expo-module-scripts": "catalog:",
+    "jest": "catalog:",
+    "json-schema-to-typescript": "^13.0.2"
+  },
+  "peerDependencies": {
+    "expo": "catalog:"
+  }
+}

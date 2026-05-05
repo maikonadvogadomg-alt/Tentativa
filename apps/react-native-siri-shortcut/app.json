@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "siri xcut",
+    "icon": "https://github.com/expo.png",
+    "platforms": [
+      "ios"
+    ],
+    "splash": {
+      "image": "https://github.com/expo.png"
+    },
+    "plugins": [
+      [
+        "@config-plugins/react-native-siri-shortcut",
+        [
+          "com.github.gustash.SiriShortcutsModuleExample.sayHello",
+          "com.github.gustash.SiriShortcutsModuleExample.somethingElse"
+        ]
+      ]
+    ],
+    "ios": {
+      "appleTeamId": "7PSDAY43Y6"
+    }
+  }
+}

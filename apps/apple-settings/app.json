@@ -1,0 +1,7 @@
+{
+  "expo": {
+    "name": "apple-settings",
+    "icon": "https://github.com/expo.png",
+    "platforms": ["ios"]
+  }
+}

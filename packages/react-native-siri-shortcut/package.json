@@ -1,0 +1,41 @@
+{
+  "name": "@config-plugins/react-native-siri-shortcut",
+  "version": "12.0.0",
+  "description": "Config plugin for react-native-siri-shortcut package",
+  "main": "build/withReactNativeSiriShortcut.js",
+  "types": "build/withReactNativeSiriShortcut.d.ts",
+  "sideEffects": false,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/expo/config-plugins.git",
+    "directory": "packages/react-native-siri-shortcut"
+  },
+  "scripts": {
+    "build": "expo-module build",
+    "clean": "expo-module clean",
+    "lint": "expo-module lint",
+    "test": "expo-module test",
+    "prepare": "expo-module prepare",
+    "expo-module": "expo-module"
+  },
+  "keywords": [
+    "react",
+    "expo",
+    "config-plugins",
+    "prebuild",
+    "react-native-siri-shortcut"
+  ],
+  "dependencies": {
+    "glob": "11.1.0"
+  },
+  "devDependencies": {
+    "@expo/config-plugins": "catalog:",
+    "expo-module-scripts": "catalog:",
+    "jest": "catalog:"
+  },
+  "peerDependencies": {
+    "expo": "catalog:"
+  },
+  "upstreamPackage": "react-native-siri-shortcut"
+}
